@@ -32,27 +32,28 @@ http://www.whois.com/whois website to get detailed information about a domain na
 
 ## Finding IP address:
 ping command is available on Windows as well as on Linux OS. Following is the example to find out the IP address of facebook.com.
-##output
+## Output
+<img width="900" height="350" alt="Screenshot 2026-11-27 113805" src="https://github.com/user-attachments/assets/f0156f44-8563-4eb2-a7dc-e6fe89bbdfd3" />
 
 
 
 ## Finding Hosting Company
 get further detail by using ip2location.com website.
-##output
+## Output
+<img width="1077" height="907" alt="Screenshot 2026-11-27 114619" src="https://github.com/user-attachments/assets/822e1b42-32b4-4a4c-82e8-a3d6a2c00ce7" />
 
 
 
 ## History of the website:
 ## output
 https://web.archive.org/
+<img width="1457" height="706" alt="image" src="https://github.com/user-attachments/assets/a57032ed-126e-47be-8cda-0be735f2e4ce" />
 
 
 # Webserver Fingerprinting:
 
 ## Netcat:
-sudo nc example.com 80
-GET / HTTP/1.1
-Host: example.com
+sudo nc chatgpt.com 80 GET / HTTP/1.1 Host: chatgpt.com
 
 
 
