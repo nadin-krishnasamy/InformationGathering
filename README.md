@@ -55,39 +55,45 @@ https://web.archive.org/
 ## Netcat:
 sudo nc chatgpt.com 80 GET / HTTP/1.1 Host: chatgpt.com
 
+<img width="1097" height="307" alt="image" src="https://github.com/user-attachments/assets/eebe675f-8717-4e36-a637-88119609aac6" />
 
 
 ## nmap:
-###output
+nmap -sL chatgpt.com
+### output
+<img width="850" height="120" alt="image" src="https://github.com/user-attachments/assets/339b1595-f585-42bb-aa64-3ebeed4b4820" />
 
 
 ## Whatweb
+whatweb chatgpt.com
 ### output
+<img width="1253" height="175" alt="image" src="https://github.com/user-attachments/assets/6a70e1bb-c514-4990-b3fa-378fdae82514" />
 
 
 ## httprint
+httprint -h https://chatgpt.com/ -s /usr/share/httprint/signatures.txt -P0 -t 30000
 ### output
-
-
+<img width="566" height="248" alt="image" src="https://github.com/user-attachments/assets/e769aba0-1f83-4a8e-b4d0-8cf361e1febb" />
 
 
 # Tracing the Location
 TCP Traceroute:
-sudo traceroute -T www.google.com
+sudo traceroute -T www.chatgpt.com
 ## output
-
+<img width="640" height="247" alt="image" src="https://github.com/user-attachments/assets/54232291-e245-4c29-8e82-2622f524478d" />
 
 ## UDP Traceroute:
 sudo traceroute -U www.google.com
 ## output
+<img width="637" height="88" alt="image" src="https://github.com/user-attachments/assets/aefc5fc4-2af9-48dd-9879-f4f15636d874" />
+
 
 
 
 ## ICMP Traceroute:
 sudo traceroute  www.google.com
 ## output
-
-
+<img width="660" height="188" alt="image" src="https://github.com/user-attachments/assets/52c9a885-7832-4cfc-a388-9a71f52b5014" />
 
 
 
